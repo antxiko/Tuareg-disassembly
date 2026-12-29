@@ -1,0 +1,10 @@
+# Tuareg, cargador: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0xDAC0 empieza_la_carga Busca la RAM, se muda a 0x2000 y sigue alli
+C 0xdac0 donde hay RAM en cada pagina
+C 0xdac3 RAM tambien donde estaba la BIOS
+C 0xdac6 RAM donde estaba el BASIC
+C 0xdac9 y en la tercera pagina
+C 0xdacc el lector, que ha venido detras de este trozo
+C 0xdacf se copia abajo, fuera de lo que se va a cargar
+C 0xdad2 252 bytes
+C 0xdad7 y desde alli se lee el resto

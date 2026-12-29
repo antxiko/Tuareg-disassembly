@@ -1,0 +1,3 @@
+# Tuareg, lector: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x2000 carga_los_cuatro_bloques La pantalla y los tres del juego
+L 0x2042 lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX; si falla, se para para siempre

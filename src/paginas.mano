@@ -1,0 +1,19 @@
+# Tuareg, paginas: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0xDBE5 ram_en_la_pagina_0 La que encontro ranuras.asm
+L 0xDBEA ram_en_la_pagina_1 La que encontro ranuras.asm
+L 0xDBEF ram_en_la_pagina_2 La que encontro ranuras.asm
+L 0xDC04 cambia_de_ranura La secundaria y la primaria, solo los bits de esa pagina
+C 0xdbf4 los bits de la pagina 0
+C 0xdbf6 y los de las otras tres
+C 0xdbfa los de la pagina 1
+C 0xdbfc y los de las otras tres
+C 0xdc00 los de la pagina 2
+C 0xdc02 y los de las otras tres
+C 0xdc05 la subranura que se encontro
+C 0xdc06 solo la de esta pagina
+C 0xdc08 el registro de subranuras
+C 0xdc0b que se lee del reves
+C 0xdc0c deja como estaban las otras tres paginas
+C 0xdc12 y ahora la ranura
+C 0xdc17 las otras paginas, como estaban
+D 0xDBD6 0xDBE5 suelto_DBD6 Las otras tres entradas de lo que sigue, para las ranuras de antes

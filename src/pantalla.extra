@@ -1,0 +1,7 @@
+C 0x8900 la tinta del fondo, hacia abajo
+C 0x8901 van dos
+C 0x8902 y tres
+C 0x891e la tinta, a los cuatro bits de arriba
+C 0x891f van dos
+C 0x8920 van tres
+C 0x8921 y cuatro

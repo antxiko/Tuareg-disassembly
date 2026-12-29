@@ -1,0 +1,89 @@
+6cab que voz es
+6cac el tempo
+6cad la copia de los registros del PSG
+6cb3 el periodo del ruido
+6cb4 la mezcla de los canales
+6cb5 la copia de los volumenes
+6cb8 las fichas de las voces
+6d42 las cuentas del ruido
+6d4c que envolventes se repiten
+6d4d el ruido de base
+6d4e lo que suma su envolvente
+6d4f que voz lleva el ruido
+6d50 por donde seguir en cada voz
+6d56 el transporte de cada voz
+3a20 los puntos de la calle, en la memoria
+4e20 los colores de la calle, en la memoria
+4fa0 el borde de abajo
+5b1f los disparos del tuareg
+5b33 los disparos enemigos
+5b47 las salidas de la ciudad
+5bb3 la lista de pintar
+7f00 la tabla de bytes girados
+8822 el efecto pedido
+88ab los minutos
+88ac la hora
+88ad los dias
+88af el cansancio
+88b0 la energia
+88b1 el final de la barra de energia
+88b3 la puerta del hotel
+88b4 la puerta de la casa de comidas
+88b5 la puerta de la armeria
+88b6 la puerta de la casa
+88b7 como es la casa por dentro
+88b8 el precio del hotel
+88b9 el precio de la comida
+88ba el precio del punial
+88bb el precio de la pistola
+88bc el precio de la metralleta
+88bd si es de noche, si estas dentro, si es la casa de Zoraida y que precios se ven
+88be lo que cobra un confidente
+88bf si duerme
+88c0 lo que dura el bocadillo
+88c1 que dice el bocadillo
+88c3 la columna del bocadillo
+88c4 la linea del bocadillo
+88c5 la casa en la que esta
+88c7 la casa de Zoraida
+88c9 que fachadas hay que reponer
+88ca el dinero, las dos ultimas cifras
+88cb el dinero, las centenas
+88cc los pasos de quien se mueve
+88ce el mando leido
+88d0 el cruce, a lo ancho
+88d1 el cruce, a lo alto
+88d2 el sitio de la figura
+88d4 la mascara del borde
+88d5 la mascara del borde, del reves
+88d6 los cuadros que faltan para el menu
+88d7 la columna del tuareg
+88d8 la linea del tuareg
+88d9 si mira a la izquierda
+88da lo que anda en cada paso
+88db los pasos de bajar por una calle
+88dc si va a subir por una calle
+88dd si sigue pulsado el disparo
+88de a que lado mira la calle, y hacia donde no puede andar
+88df el paso del tuareg
+88e0 el arma
+88e1 los disparos que quedan
+88e2 si esta en la pantalla
+88e4 la columna del tiesto
+88e5 la linea del tiesto
+88e6 como esta de roto el tiesto
+88e7 el dibujo del tuareg
+88e9 la ficha del cruce
+88eb la ficha de la calle, mientras esta dentro
+88ef el dado
+80d8 el color, dentro del OR
+8a8a la pila del BASIC
+8beb cuanto se corre el dibujo
+8bb2 cuanto se corre la mascara
+8c63 de donde se lee el mando
+9300 si corre el reloj: un RET lo para
+9491 las lineas de la figura
+a957 si es AND, OR o nada
+de5a los de dentro
+5a1f lo que tapa el bocadillo
+5d75 lo que tapa el tiesto

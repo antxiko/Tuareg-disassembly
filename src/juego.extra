@@ -1,0 +1,25 @@
+C 0x8771 no era la del chip de video
+C 0x9297 seis bytes por ficha
+C 0x9299 por cuatro
+C 0x97e0 dos medios bytes por cruce
+C 0x97e2 por cuatro
+C 0x97e4 por doce
+C 0xa977 cuatro barrios por fila
+C 0xa978 y la fila entera
+C 0xa97b siete bytes por nombre
+C 0xa97d por cuatro
+C 0xaac3 el escalon sube
+C 0xad25 ya esta en la voz que toca
+C 0xadab cada elemento ocupa dos bytes
+C 0x87c3 mira la paridad
+C 0x87c4 el estado vale casi siempre 0xC4, impar; si alguien ya lo ha leido en ese cuadro vale 0x9F, par: en vez de musica, el escondite cambia de casa
+C 0x85ea la casa siguiente
+C 0x85f6 despues de la ultima, la primera
+C 0x8a39 el color de la noche, y a la vuelta
+C 0x9280 empieza en la otra punta de la ciudad
+C 0x9e24 diez monedas
+C 0x9ea4 miente: norte, este, sur u oeste al azar, o se calla
+C 0x9ff5 cada golpe quita cuatro
+C 0xa554 el barrio donde esta Zoraida
+C 0x8a80 la Y
+C 0x8a82 pero el salto ya no pregunta: detras quedo la vuelta al BASIC

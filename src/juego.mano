@@ -1,0 +1,317 @@
+# Tuareg, juego: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x8029 color_de_noche De dia lo deja como esta; de noche, otro segun el papel
+L 0x8039 linea_del_bufer HL, los puntos de la casilla B, C
+L 0x8060 ensenia_los_puntos Los tres tercios del dibujo de la memoria
+L 0x8084 ensenia_los_colores Los tres tercios
+L 0x80A8 sube_puntos_por_columnas B lineas de 32 bytes
+L 0x80CA sube_colores_por_columnas Cada color, ocho veces
+L 0x80F3 lee_el_teclado E, las cinco teclas
+L 0x80FB una_del_mando De cinco
+L 0x8110 mira_una_tecla Z si esta pulsada
+L 0x8127 lee_el_joystick E, igual que lee_el_teclado
+L 0x8158 colores_del_bloque_grande Cuatro por cuatro, al bufer
+L 0x818B colores_del_bloque_chico Dos por dos, al bufer
+L 0x81AF pinta_por_lineas B casillas de ancho y C lineas de DE, en HL de la VRAM
+L 0x81D1 borra_el_arma Del marcador
+L 0x81DC pinta_un_dibujo B columnas y C lineas de DE, en HL de la VRAM
+L 0x81FA rellena_un_rectangulo B columnas y C lineas con el valor E
+L 0x8213 oscurece_la_calle Los colores a negro
+L 0x823A linea_siguiente_en_la_vram Al acabar una casilla pasa a la de al lado
+L 0x8248 linea_anterior_en_la_vram Al reves
+L 0x8257 pinta_colores Cada byte de DE, ocho veces
+L 0x827C espera_un_rato A veces 16 KB
+L 0x828B numero_al_azar Con la ROM como dado
+L 0x82A4 creditos_y_menu Se turnan mientras nadie juega
+L 0x82C0 menu Teclado, joystick y jugar
+L 0x82C9 vuelta_del_menu Si nadie toca nada, a los creditos
+L 0x82F7 escribe_el_menu Tres lineas
+L 0x8338 elige_el_joystick Cambia de donde se lee
+L 0x8349 elige_el_teclado Cambia de donde se lee
+L 0x835A lee_las_opciones El 0, el 1 y el 2
+L 0x83E6 borra_la_pantalla Los colores a negro
+L 0x83FB borra_el_bufer Puntos y colores
+L 0x8416 pinta_una_letra Ocho lineas y su color
+L 0x8444 escribe Un texto: cuantas letras, su color y las letras
+L 0x8469 linea_de_letras_siguiente Baja ocho puntos
+L 0x847E espera_una_tecla Hasta que haya alguna
+L 0x8484 espera_que_suelten Hasta que no haya ninguna
+L 0x848A hay_alguna_tecla Las nueve filas
+L 0x849B pausa Con la H, hasta otra tecla
+L 0x84AD escribe_los_creditos Once lineas
+L 0x85C6 escribe_dos_cifras Las de A, una encima de otra
+L 0x85DB escribe_una_cifra La de abajo
+L 0x85E2 cambia_el_escondite La casa siguiente de las 47; el menu llega aqui segun la paridad del estado del VDP
+L 0x86B9 apunta_para_escribir HL, la direccion de la VRAM
+L 0x86E0 sube_a_la_vram BC bytes de la memoria
+L 0x86EF llena_la_vram BC veces E
+L 0x86FD prepara_la_pantalla Registros, puntos, colores y casillas
+L 0x870E pon_los_registros Los ocho del VDP
+L 0x8729 borra_los_puntos A cero
+L 0x8733 llena_los_colores Con el valor B
+L 0x8748 casillas_en_orden Por columnas dentro de cada tercio
+L 0x8761 enciende_la_pantalla Registro 1
+L 0x876C interrupcion_de_la_partida Corre el reloj y, si hay un efecto apuntado, lo pone
+L 0x87AF manda_un_efecto Los registros del chip
+L 0x87BF interrupcion_del_menu La musica, o el sorteo del escondite
+L 0x87E7 empieza_la_musica Las tres voces, y la interrupcion del menu
+L 0x880A calla_las_tres_voces Las tres, a una partitura vacia
+L 0x89AD arranque Pila, pantalla y las salidas de la ciudad
+L 0x89C7 al_menu Musica, menu y preparar la partida entera
+L 0x8A18 llega_a_un_cruce Mira que puertas hay
+L 0x8A21 entra_en_una_casa Empieza sin nadie en la calle
+L 0x8A2A pinta_la_calle Las cuatro fachadas y el suelo
+L 0x8A39 a_la_vuelta De aqui a la vuelta de la partida
+L 0x8A3C vuelta_de_la_partida Un cuadro
+L 0x8A8C monta_la_calle En la memoria, con sus colores
+L 0x8AE3 una_fachada Dos bloques de ancho y tres de alto
+L 0x8B14 pinta_un_bloque_grande Sus 32 lineas y sus colores
+L 0x8B1A copia_32_por_32 Cuatro bytes por linea
+L 0x8B2E pinta_un_bloque_chico Sus 16 lineas y sus colores
+L 0x8B40 donde_esta_el_bloque_grande 144 bytes cada uno
+L 0x8B54 donde_esta_el_bloque_chico 36 bytes cada uno
+L 0x8B65 donde_esta_la_fachada Seis bytes cada una
+L 0x8B75 donde_esta_el_suelo Dieciseis bytes cada uno
+L 0x8B84 pinta_una_figura Con mascara, corrida punto a punto
+L 0x8BB3 corre_la_mascara Un punto por cada dos instrucciones; se entra segun los que falten
+L 0x8C24 prepara_la_mascara Para los bordes
+L 0x8C3F mueve_al_tuareg Mando, puertas, y ponerlo en la lista de pintar
+L 0x8C82 reparte_el_mando Arriba, abajo, izquierda y derecha
+L 0x8C9A mira_el_disparo Con la metralleta, a rafagas; con lo demas, de uno en uno
+L 0x8CBA dispara Busca un hueco de los cinco
+L 0x8CCE un_disparo_nuevo Gasta uno, y si era el ultimo se queda sin arma
+L 0x8D1F vuelan_los_disparos Los cinco
+L 0x8D92 va_hacia_arriba Y si no puede mas, mira las puertas y la calle de arriba
+L 0x8DDE no_puede_subir_mas Mira si hay puerta o calle
+L 0x8E0D tuerce_hacia_arriba Entra por la calle del fondo: cambia el lado al que mira
+L 0x8E5B mira_la_puerta_del_hotel Solo antes de las ocho; recupera tres por cada hora que duerme
+L 0x8E93 duerme Hasta las ocho
+L 0x8EA8 pone_la_energia En la barra, hasta 24
+L 0x8ED2 mira_la_casa_de_comidas Solo a las 14
+L 0x8F43 mira_la_armeria De 10 a 19
+L 0x8F8E ensenia_un_arma E, la siguiente; C, comprarla
+L 0x8FF8 compra_el_arma Si llega el dinero
+L 0x9021 sale_de_la_tienda Repone la calle
+L 0x9038 va_hacia_abajo Y mira la calle de abajo
+L 0x907B tuerce_hacia_abajo Por la calle de delante
+L 0x909F va_a_la_derecha Cuatro puntos
+L 0x90B0 un_paso_a_la_derecha Y cambia de dibujo
+L 0x90CA pon_el_dibujo_del_tuareg El paso A de la tabla HL
+L 0x90DA se_sale_por_la_derecha El cruce siguiente; la ciudad da la vuelta
+L 0x9129 va_a_la_izquierda Cuatro puntos
+L 0x914C se_sale_por_la_izquierda El cruce anterior; la ciudad da la vuelta
+L 0x9198 sale_de_la_casa Por abajo, y guarda quien queda vivo dentro
+L 0x91E4 llena_la_barra_de_energia 24
+L 0x9206 escribe_el_dinero Tres cifras
+L 0x921F escribe_el_marcador Energia, dinero, brujula y hora
+L 0x9228 escribe_la_hora -
+L 0x923E paga Lo que diga HL; con acarreo si no llega
+L 0x9256 empieza_la_partida 400 monedas, las diez, y lejos de Zoraida
+L 0x92C7 ficha_mas_adelante BC fichas, y vuelve a empezar al llegar al final
+L 0x92E8 ficha_mas_atras BC fichas
+L 0x9311 pasa_un_minuto Y las horas, y los dias: al tercero se acaba
+L 0x9351 pasa_el_cansancio Cada 250 vueltas, uno menos de energia
+L 0x935C un_punto_menos_de_energia Y si no queda, se acaba
+L 0x9382 mira_que_puertas_hay Hotel, comidas y armeria de este cruce
+L 0x93E2 busca_el_cruce En una lista de B sitios
+L 0x9404 delante_de_la_puerta Sin acarreo si esta entre la puerta y diez puntos mas
+L 0x9417 ensenia_el_precio_de_la_comida Mientras se esta delante
+L 0x943F borra_dos_letras -
+L 0x9458 ensenia_el_precio_del_hotel Mientras se esta delante
+L 0x9483 apunta_una_figura De 24 por 40, a la lista de pintar
+L 0x9486 apunta_en_orden_de_altura Los de mas abajo, los ultimos
+L 0x94C9 vacia_la_lista_de_pintar Treinta
+L 0x94D7 pinta_la_lista Todas las figuras apuntadas
+L 0x950C apunta_las_fachadas_tocadas Para reponer solo esas
+L 0x953C repone_las_fachadas Las que han tapado las figuras
+L 0x9584 repone_dos_bloques Y el borde de abajo
+L 0x95B2 pinta_el_suelo Mas oscuro de noche, y negro donde no sigue la calle
+L 0x95F4 mira_si_hay_casa De las 47; pone a los cuatro de dentro
+L 0x9685 entra_en_la_casa Por la puerta
+L 0x96BE gira_la_figura Con la tabla de 0x7F00
+L 0x96E7 tabla_de_bytes_girados 256, en 0x7F00
+L 0x96FC noche_o_dia De ocho de la tarde a siete, todo mas oscuro
+L 0x9727 baja_por_la_calle Los pasos de torcer hacia abajo
+L 0x9797 aparta_a_los_que_estan_lejos Solo se mueven los de los cruces de al lado
+L 0x97DF salidas_del_cruce De una tabla de medios bytes
+L 0x9802 mueve_a_la_gente Los 182
+L 0x984E un_vecino Anda, y si lo tocas te quedas su dinero
+L 0x9854 anda_como_un_vecino Lo mismo para el confidente
+L 0x99B6 un_confidente Anda, y cobra diez monedas por el consejo
+L 0x99BF muere_uno_de_la_calle Parpadea y sale otro en otra parte del barrio
+L 0x9A2A muere_uno_de_dentro Parpadea y ya no vuelve
+L 0x9A55 cabe_en_el_cruce_de_al_lado Y no sale de su barrio
+L 0x9AA1 no_mas_de_tres_por_cruce Acarreo si ya los hay
+L 0x9ADD esta_en_la_pantalla 88E2
+L 0x9B04 da_un_paso Los que persiguen, ademas apuntan
+L 0x9B24 dibujo_del_paso A de la tabla HL
+L 0x9B34 apunta_a_esta_persona Donde esta y mirando adonde va
+L 0x9B5C casas_como_al_principio Copia quien hay dentro de cada una
+L 0x9B75 reparte_a_la_gente Cada uno en su barrio, al azar
+L 0x9B7B coloca_a_uno En un cruce de su barrio con salida y sin tres
+L 0x9C36 elige_calle_mirando_al_norte Para acercarse al tuareg o seguir
+L 0x9C4F elige_calle_mirando_al_oeste Para acercarse al tuareg o seguir
+L 0x9C68 rutina_segun_donde_este De una tabla de nueve
+L 0x9D5F donde_esta_el_tuareg De 0 a 8, segun la fila y la columna
+L 0x9D85 prepara_las_salidas Las de cada cruce, en medios bytes
+L 0x9DAB si_se_ve_mira_si_toca -
+L 0x9DB0 toca_al_tuareg Segun quien sea: guardian, ladron, vecino o confidente
+L 0x9DED empuja_al_tuareg El guardian no deja pasar
+L 0x9E0B roba_el_arma Y se da la vuelta
+L 0x9E24 da_un_consejo Cobra y dice hacia donde ir; en un barrio enfadado, miente
+L 0x9EC9 empuja_dentro_de_la_casa Tres puntos
+L 0x9ED8 choca_con_el_tuareg Y apunta hacia donde no puede andar
+L 0x9F2F cansa_mas Tocar a alguien quita energia
+L 0x9F48 le_da_un_disparo Si esta en la pantalla
+L 0x9F4D mira_los_cinco_disparos El guardian aguanta varios
+L 0x9FB7 disparos_contra_el_tuareg Cada uno quita cuatro de energia
+L 0x9FF5 quita_energia Cuatro
+L 0xA01C le_quita_el_dinero Hasta 499
+L 0xA045 se_queda_su_arma Si es mejor que la que lleva
+L 0xA07C confidente_enfadado Se acerca y dispara
+L 0xA09D dispara_si_mira_al_tuareg -
+L 0xA0C2 ladron_enfadado Se acerca y dispara
+L 0xA0EA un_guardian Delante de la puerta de su casa
+L 0xA1E6 un_ladron Corre a seis puntos por paso
+L 0xA32D el_de_la_ventana Tira un tiesto cuando pasas por debajo
+L 0xA39E pinta_la_ventana Tres dibujos
+L 0xA3C3 pasa_por_debajo A menos de 24 puntos
+L 0xA3DB cae_el_tiesto Y si da, quita cuatro de energia
+L 0xA403 se_rompe_el_tiesto Cinco cuadros
+L 0xA463 guarda_lo_de_detras_del_tiesto -
+L 0xA487 repone_lo_de_detras_del_tiesto -
+L 0xA4AB se_pone_a_su_altura Dos puntos arriba o abajo
+L 0xA4F2 dispara_a_la_izquierda -
+L 0xA4F6 dispara_a_la_derecha -
+L 0xA4F8 un_disparo_enemigo Busca un hueco de los cinco
+L 0xA52A a_veces_se_da_la_vuelta -
+L 0xA548 divide_entre_tres B, y el resto en A
+L 0xA554 enfada_al_barrio_de_zoraida Desde el principio
+L 0xA56F enfada_a_su_barrio A todos los del barrio de quien ha caido
+L 0xA593 mueve_a_los_de_dentro Los cuatro; si no queda ninguno y es la casa, el final
+L 0xA5CF uno_de_dentro_sin_arma Va y viene
+L 0xA65A uno_de_dentro_con_arma Va y viene, y dispara
+L 0xA6FD cambia_de_arma Pinta la que sea en el marcador, con sus disparos
+L 0xA73C escribe_los_disparos_que_quedan -
+L 0xA75A sin_disparos_ni_tiesto Todo a cero
+L 0xA772 prepara_a_la_gente Y un guardian en cada casa menos en dos
+L 0xA7E9 final Las dos lineas y la pantalla de Zoraida
+L 0xA870 se_acaba_la_partida Parpadea y al menu
+L 0xA8A7 empieza_a_acabarse Doce cuadros
+L 0xA8AD pinta_la_brujula NESO u ONES
+L 0xA8EE pinta_el_bocadillo Guarda lo de detras
+L 0xA92D guarda_lo_del_bocadillo -
+L 0xA941 quita_el_bocadillo Repone lo de detras
+L 0xA949 pinta_32_por_32 Con la operacion que diga 0xA957
+L 0xA967 escribe_el_barrio De doce
+L 0xA9BA prepara_la_voz Borra la ficha de la voz A y le apunta la partitura DE
+L 0xA9D9 toca_la_musica Las tres voces, la envolvente del ruido y al PSG
+L 0xA9E7 una_voz Descuenta su nota y, si se acaba, lee la siguiente
+L 0xAA06 lee_la_partitura Una nota, o una orden si el byte pasa de 0x7F
+L 0xAA15 es_una_nota Saca su periodo de la tabla, con el transporte de la voz
+L 0xAA28 empieza_la_nota Enciende el canal y arranca las envolventes
+L 0xAA40 deja_la_partitura Guarda por donde va y pone la duracion
+L 0xAA52 sigue_la_nota Un cuadro menos de esta nota
+L 0xAA67 paso_de_volumen Una de las dos partes de la envolvente de volumen
+L 0xAAA8 paso_de_tono Una de las tres partes de la envolvente de tono
+L 0xAB0B saca_la_voz Volumen y periodo de esta voz, a la copia de los registros
+L 0xAB3D envolvente_del_ruido Mueve el periodo del ruido
+L 0xAB87 arranca_el_volumen Carga las dos partes de la envolvente de volumen
+L 0xAB9F arranca_el_tono Carga las tres partes de la envolvente de tono
+L 0xABB7 arranca_el_ruido Carga las dos partes de la envolvente del ruido
+L 0xABD3 orden_volumen El byte que sigue es el volumen
+L 0xABDC orden_duracion El byte que sigue es la duracion, por el tempo
+L 0xABF1 orden_mezcla Tono, ruido o los dos
+L 0xABFC orden_fin Calla la voz
+L 0xAC21 orden_tempo Saca el tempo de una division
+L 0xAC3B orden_ruido Fija el periodo del ruido
+L 0xAC4F orden_silencio Espera sin tocar
+L 0xAC53 orden_desde_el_principio Vuelve al comienzo de la partitura
+L 0xAC62 orden_ligadura Suma varias duraciones
+L 0xAC85 orden_dan_vueltas Marca que envolventes se repiten
+L 0xAC99 orden_instrumento Copia 15 bytes de la tabla de instrumentos
+L 0xACE2 orden_instrumento_de_ruido Copia 6 bytes de la tabla del ruido
+L 0xAD1C mezcla_del_canal Pone los bits de esta voz en el registro 7
+L 0xAD39 orden_frase Salta a una frase y guarda por donde iba
+L 0xAD55 orden_fin_de_frase Vuelve a donde estaba
+L 0xAD66 orden_transporte Sube o baja las notas de esta voz
+L 0xAD70 transporte_de_la_voz HL, donde se guarda
+L 0xAD7B multiplica HL = A por DE
+L 0xAD90 divide BC entre DE
+L 0xADAA elemento_de_la_tabla HL, la palabra A de la tabla HL
+L 0xADB7 manda_al_psg Los once primeros registros, de la copia al PSG
+C 0x8771 no era la del chip de video
+C 0x9297 seis bytes por ficha
+C 0x9299 por cuatro
+C 0x97e0 dos medios bytes por cruce
+C 0x97e2 por cuatro
+C 0x97e4 por doce
+C 0xa977 cuatro barrios por fila
+C 0xa978 y la fila entera
+C 0xa97b siete bytes por nombre
+C 0xa97d por cuatro
+C 0xaac3 el escalon sube
+C 0xad25 ya esta en la voz que toca
+C 0xadab cada elemento ocupa dos bytes
+C 0x87c3 mira la paridad
+C 0x87c4 el estado vale casi siempre 0xC4, impar; si alguien ya lo ha leido en ese cuadro vale 0x9F, par: en vez de musica, el escondite cambia de casa
+C 0x85ea la casa siguiente
+C 0x85f6 despues de la ultima, la primera
+C 0x8a39 el color de la noche, y a la vuelta
+C 0x9280 empieza en la otra punta de la ciudad
+C 0x9e24 diez monedas
+C 0x9ea4 miente: norte, este, sur u oeste al azar, o se calla
+C 0x9ff5 cada golpe quita cuatro
+C 0xa554 el barrio donde esta Zoraida
+C 0x8a80 la Y
+C 0x8a82 pero el salto ya no pregunta: detras quedo la vuelta al BASIC
+D 0x8000 0x8019 resto_8000 Lo que hubiera en la memoria al grabar la cinta: nadie lo lee como dibujo
+D 0x8019 0x8029 colores_de_noche El que toca de noche, segun el papel de dia
+D 0x804F 0x8060 resto_804F Un trozo de programa que nadie ejecuta
+D 0x811B 0x8125 teclas_del_juego Fila y bit de espacio, Q, A, O y P
+D 0x8125 0x8127 suelto_8125 Una sexta que no se mira
+D 0x8312 0x831F texto_teclado 1.- TECLADO
+D 0x831F 0x832D texto_joystick 2.- JOYSTICK
+D 0x832D 0x8338 texto_jugar 0.- JUGAR
+D 0x8365 0x836D teclas_del_menu Fila y bit de cuatro
+D 0x836D 0x8381 texto_intentalo INTENTALO DE NUEVO
+D 0x8381 0x8392 texto_pulsa_una_tecla PULSA UNA TECLA
+D 0x8392 0x83E6 barrios Doce nombres de cinco letras
+D 0x8513 0x85B3 textos_de_los_creditos Once lineas
+D 0x85B3 0x85B5 cuenta_del_menu Lo que falta para los creditos
+D 0x85B5 0x85C6 resto_85B5 Un trozo de programa que nadie ejecuta
+D 0x8601 0x86B9 resto_8601 Un trozo de cargador de cinta que nadie ejecuta
+D 0x86C8 0x86E0 resto_86C8 Pone una direccion de VRAM para leer: nadie la llama
+D 0x8721 0x8729 valores_del_vdp Del 7 al 0
+D 0x8822 0x8823 efecto_pedido 255, ninguno
+D 0x8823 0x8827 suelto_8823 Cuatro bytes que nadie usa
+D 0x8827 0x8837 efectos Donde esta cada uno de los ocho
+D 0x8837 0x88AB registros_de_los_efectos Cuantos, y parejas de registro y valor
+D 0x88AB 0x88EF variables Las del juego
+D 0x88EF 0x893D pasos_de_cada_uno Los cuatro dibujos de cada figura: el tuareg de lado, de frente y de espaldas, el vecino, el de la ventana, el confidente, el ladron, el guardian y el tiesto roto
+D 0x893D 0x89AD suelos Siete, de dieciseis bloques
+D 0x8A84 0x8A8C vuelta_al_basic Repone la pila y vuelve: ya no se llega
+D 0x8BEC 0x8C24 corre_el_dibujo Igual que corre_la_mascara, para el dibujo; se entra segun los puntos que falten
+D 0x9786 0x9797 resto_9786 Un trozo de programa que nadie ejecuta
+D 0x9D4B 0x9D5F rutinas_segun_donde_este Dos tablas: mirando al norte y al oeste
+D 0xA83F 0xA84C texto_enhorabuena ENHORABUENA
+D 0xA84C 0xA867 texto_has_conseguido HAS CONSEGUIDO RESCATAR A
+D 0xA867 0xA870 texto_zoraida ZORAIDA
+D 0xA8E6 0xA8EE letras_de_la_brujula NESO y ONES
+D 0xA98E 0xA9BA resto_A98E Otra entrada del mismo motor de musica, que aqui no se usa
+D 0xADCC 0xCC2C bloques_grandes Cincuenta y cuatro, de 32 por 32: 128 bytes de puntos y 16 de colores
+D 0xCC2C 0xCCE0 bloques_chicos Cinco, de 16 por 16: 32 bytes de puntos y 4 de colores
+D 0xCCE0 0xCF38 fachadas Cien: dos bloques de ancho por tres de alto
+D 0xCF38 0xCF44 resto_CF38 Sin uso
+D 0xCF44 0xCF62 hoteles Seis: columna, fila, lado, puerta y precio
+D 0xCF62 0xCF7B casas_de_comidas Cinco: columna, fila, lado, puerta y precio
+D 0xCF7B 0xCFBA armerias Nueve: columna, fila, lado, puerta y tres precios
+D 0xCFBA 0xCFC0 armeria_por_dentro Cuatro fachadas, suelo y salidas
+D 0xCFC0 0xCFC6 casa_de_comidas_por_dentro Cuatro fachadas, suelo y salidas
+D 0xCFC6 0xCFCC otra_casa_de_comidas_por_dentro La de las caras o la de las baratas
+D 0xCFCC 0xD4DC ciudad Nueve filas de 24 fichas: doce cruces mirando al norte y los doce mirando al oeste
+D 0xD4DC 0xD4FA casas_por_dentro Cinco, de seis bytes; se usan cuatro
+D 0xD4FA 0xDB8A ladron_y_guardian Siete dibujos de 24 por 40, con su mascara
+D 0xDB8A 0xDE5A confidente Tres de 24 por 40
+D 0xDE5A 0xDE82 los_de_dentro Las cuatro fichas de la casa en la que estas
+D 0xDE82 0xF682 puntos_del_final Zoraida
+D 0xF682 0xF982 colores_del_final 768

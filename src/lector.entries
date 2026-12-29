@@ -1,0 +1,2 @@
+0x2000  # jp del cargador
+0x20ED  # lee_un_bloque la mete en la pila

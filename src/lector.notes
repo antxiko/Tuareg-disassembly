@@ -1,0 +1,84 @@
+# Generado por tools/anota.py a partir de src/lector.mano. No se edita.
+L 0x2000 carga_los_cuatro_bloques La pantalla y los tres del juego
+L 0x2042 lee_un_bloque La LD-BYTES del Spectrum, con los puertos del MSX; si falla, se para para siempre
+C 0x200c acarreo: carga_los_cuatro_bloques dice que no
+C 0x200d la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x2021 acarreo: carga_los_cuatro_bloques dice que no
+C 0x2022 la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x202e acarreo: carga_los_cuatro_bloques dice que no
+C 0x202f la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x203b acarreo: carga_los_cuatro_bloques dice que no
+C 0x203c la LD-BYTES del Spectrum, con los puertos del MSX
+C 0x2042 la rutina: sigue en lee_un_bloque
+C 0x2045 guarda HL: se saca mas adelante, en otra parte
+C 0x2046 guarda A y banderas: hace falta para otra cosa (el motor del casete)
+C 0x2049 el motor del casete
+C 0x204d elige el registro del PSG
+C 0x204f A y banderas otra vez, como en 0x2046
+C 0x2051 guarda A en el otro juego
+C 0x2053 sin interrupciones: va a usar la pila o el VDP
+C 0x2058 adelante, a 0x20CA
+C 0x205b no: atras, a 0x2058
+C 0x2060 repite desde 0x2060, B vueltas
+C 0x2063 queda algo en HL?
+C 0x2064 cero si los dos bytes de HL lo son
+C 0x2065 no: atras, a 0x2060
+C 0x2067 adelante, a 0x20C6
+C 0x206a no: atras, a 0x2058
+C 0x206e adelante, a 0x20C6
+C 0x2071 no: atras, a 0x2058
+C 0x2076 no: atras, a 0x2058
+C 0x2079 no: atras, a 0x206C
+C 0x207d adelante, a 0x20CA
+C 0x2080 no: atras, a 0x2058
+C 0x2085 no: atras, a 0x207B
+C 0x2087 adelante, a 0x20CA
+C 0x208a sale de lee_un_bloque si la llamada vuelve con NC
+C 0x208f adelante, a 0x20A9
+C 0x2091 recupera el A guardado
+C 0x2092 no: adelante, a 0x2099
+C 0x2097 adelante, a 0x20A3
+C 0x209c sale de lee_un_bloque si no es cero
+C 0x20a0 DE al byte siguiente, para la proxima
+C 0x20a1 adelante, a 0x20A5
+C 0x20a3 IX al byte siguiente
+C 0x20a6 guarda A en el otro juego
+C 0x20ab adelante, a 0x20C6
+C 0x20ae sale de lee_un_bloque si la llamada vuelve con NC
+C 0x20b6 no: atras, a 0x20AB
+C 0x20bc DE es cero?
+C 0x20bd cero si los dos bytes de DE lo son
+C 0x20be no: atras, a 0x2091
+C 0x20c3 sale de lee_un_bloque si es menor
+C 0x20c4 adelante, a 0x20C4
+C 0x20c6 adelante, a 0x20CA
+C 0x20c9 sale de lee_un_bloque si la llamada vuelve con NC
+C 0x20cd no: atras, a 0x20CC
+C 0x20cf mira si A es cero
+C 0x20d2 sale de lee_un_bloque si es cero
+C 0x20d5 lee del PSG
+C 0x20db si: atras, a 0x20D0
+C 0x20e5 al VDP
+C 0x20e9 al VDP
+C 0x20eb acarreo: lee_un_bloque dice que no
+C 0x20ec sale con acarreo de lee_un_bloque
+C 0x20f1 el motor del casete
+C 0x20f5 al VDP
+C 0x20f9 al VDP
+C 0x20fb fin de lee_un_bloque
+L 0x2058 lee_un_bloque_1
+L 0x2060 lee_un_bloque_2
+L 0x206c lee_un_bloque_3
+L 0x207b lee_un_bloque_4
+L 0x2091 lee_un_bloque_5
+L 0x2099 lee_un_bloque_6
+L 0x20a3 lee_un_bloque_7
+L 0x20a5 lee_un_bloque_8
+L 0x20a9 lee_un_bloque_9
+L 0x20ab lee_un_bloque_10
+L 0x20c4 lee_un_bloque_11
+L 0x20c6 lee_un_bloque_12
+L 0x20ca lee_un_bloque_13
+L 0x20cc lee_un_bloque_14
+L 0x20d0 lee_un_bloque_15
+L 0x20ed lee_un_bloque_16

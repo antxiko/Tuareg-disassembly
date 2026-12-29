@@ -1,0 +1,74 @@
+# Generado por tools/anota.py a partir de src/base.mano. No se edita.
+L 0x7D03 sin_la_de_pruebas Un RET: la vuelta de la partida llama aqui y no pasa nada
+L 0x7D04 donde_esta_todo La de pruebas: escribe donde estas y donde esta Zoraida
+L 0x7D49 dos_cifras_hexadecimales En BC
+D 0x50A0 0x5247 casas Las 47 donde puede estar Zoraida, de nueve bytes: columna, fila, lado, puerta, como es por dentro y los cuatro que hay
+D 0x5247 0x5303 gente_de_las_casas Los cuatro de cada una, para reponerlos en otra partida
+D 0x5303 0x5A1F gente_de_la_calle 182 fichas de diez bytes: 48 vecinos, 48 confidentes, 12 ladrones, 45 guardianes y 29 en las ventanas
+D 0x5A1F 0x5B1F lo_de_detras_del_bocadillo Lo que tapa
+D 0x5B1F 0x5B33 disparos_del_tuareg Cinco: arma, columna, linea y paso
+D 0x5B33 0x5B47 disparos_enemigos Cinco: arma, columna, linea y paso
+D 0x5B47 0x5B7D salidas_de_la_ciudad Medio byte por cruce y lado
+D 0x5B7D 0x5BB3 suelto_5B7D Sin uso
+D 0x5BB3 0x5C85 lista_de_pintar Treinta figuras: columna, linea, dibujo, si va girada y su tamanio
+D 0x5C85 0x5D75 figura_girada La que se esta pintando al reves
+D 0x5D75 0x5DA5 lo_de_detras_del_tiesto Lo que tapa
+D 0x5DA5 0x5F85 resto_5DA5 Sin uso, salvo la direccion de la fuente, que cae delante
+D 0x5F85 0x6385 puntos_del_marcador 256 por 32
+D 0x6385 0x6405 colores_del_marcador 32 por 4
+D 0x6405 0x65B5 tiesto_roto Tres dibujos de 24 por 24
+D 0x65B5 0x6635 punial_que_vuela Dos dibujos de 16 por 16: a la derecha y a la izquierda
+D 0x6635 0x68B5 bocadillos VETE AL NORTE, SUR, OESTE y ESTE, y el hueco; de 32 por 32
+D 0x68B5 0x68C5 bala 8 por 8
+D 0x68C5 0x69A5 armas_del_marcador Pistola, punial y metralleta
+D 0x69A5 0x6A05 tiesto 24 por 16
+D 0x6A05 0x6B85 el_de_la_ventana_dibujos Tres de 32 por 32, sin mascara
+D 0x6B85 0x6BCD pila La del programa
+D 0x6BCD 0x6C8D periodos El periodo del PSG para cada nota, 96
+D 0x6C8D 0x6CAB ordenes_de_la_musica La rutina de cada orden, de 0x80 a 0x8E
+D 0x6CAB 0x6D50 estado_de_la_musica La voz en curso, el tempo, la copia de los registros del PSG y las tres fichas de 46 bytes
+D 0x6D50 0x6D59 vueltas_de_la_musica Por donde seguir tras cada frase, y el transporte de cada voz
+D 0x6D59 0x6E1C instrumentos Trece, de quince bytes
+D 0x6E1C 0x6E28 ruidos Dos, de seis bytes
+D 0x6E28 0x6E52 frases_de_la_musica Donde empieza cada una de las once; las otras diez no se usan
+D 0x6E52 0x706C notas_de_las_frases Las frases
+D 0x706C 0x7089 musica_voz_1 La partitura, primera voz
+D 0x7089 0x70CC musica_voz_2 La partitura, segunda voz
+D 0x70CC 0x70D3 musica_voz_3 La partitura, tercera voz
+D 0x70D3 0x7763 tuareg_de_lado_y_de_frente Siete dibujos de 24 por 40, con su mascara
+D 0x7763 0x7A33 tuareg_de_espaldas Tres de 24 por 40
+D 0x7A33 0x7D03 vecino Tres de 24 por 40
+D 0x7D63 0x7D6D texto_xpant XPANT, y dos cifras
+D 0x7D6D 0x7D77 texto_ypant YPANT, y dos cifras
+D 0x7D77 0x7D87 cifras_hexadecimales De la 0 a la F
+D 0x7D87 0x7D8E texto_escondite Donde esta Zoraida
+C 0x7d03 con este RET, la de pruebas no llega a empezar
+C 0x7d04 el cruce, a lo ancho
+C 0x7d07 en BC
+C 0x7d0e el cruce, a lo alto
+C 0x7d11 en BC
+C 0x7d1b XPANT, y dos cifras
+C 0x7d1e un texto
+C 0x7d24 YPANT, y dos cifras
+C 0x7d27 un texto
+C 0x7d2a la casa de Zoraida
+C 0x7d2d lee la casa de Zoraida
+C 0x7d2e guarda HL mientras llama a dos_cifras_hexadecimales
+C 0x7d2f en BC
+C 0x7d36 HL otra vez: en BC
+C 0x7d37 HL al byte siguiente, que es el que toca
+C 0x7d38 lee el byte que toca: en BC
+C 0x7d39 en BC
+C 0x7d43 donde esta Zoraida
+C 0x7d46 un texto
+C 0x7d4a A: solo los bits de 0x0F
+C 0x7d4f de la 0 a la F
+C 0x7d52 HL + de la 0 a la F
+C 0x7d53 B, de de la 0 a la F
+C 0x7d55 A: entre 2
+C 0x7d57 A: entre 2
+C 0x7d59 A: entre 2
+C 0x7d5b A: entre 2
+C 0x7d60 HL + de la 0 a la F
+C 0x7d61 C, de de la 0 a la F
+C 0x7d62 fin de dos_cifras_hexadecimales

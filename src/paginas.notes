@@ -1,0 +1,31 @@
+# Generado por tools/anota.py a partir de src/paginas.mano. No se edita.
+L 0xDBE5 ram_en_la_pagina_0 La que encontro ranuras.asm
+L 0xDBEA ram_en_la_pagina_1 La que encontro ranuras.asm
+L 0xDBEF ram_en_la_pagina_2 La que encontro ranuras.asm
+L 0xDC04 cambia_de_ranura La secundaria y la primaria, solo los bits de esa pagina
+D 0xDBD6 0xDBE5 suelto_DBD6 Las otras tres entradas de lo que sigue, para las ranuras de antes
+C 0xdbe8 adelante, a 0xDBF4: los bits de la pagina 0
+C 0xdbed adelante, a 0xDBFA: los de la pagina 1
+C 0xdbf2 adelante, a 0xDC00: los de la pagina 2
+C 0xdbf4 los bits de la pagina 0
+C 0xdbf6 y los de las otras tres
+C 0xdbf8 la secundaria y la primaria, solo los bits de esa pagina
+C 0xdbfa los de la pagina 1
+C 0xdbfc y los de las otras tres
+C 0xdbfe la secundaria y la primaria, solo los bits de esa pagina
+C 0xdc00 los de la pagina 2
+C 0xdc02 y los de las otras tres
+C 0xdc04 sin interrupciones mientras: la subranura que se encontro
+C 0xdc05 la subranura que se encontro
+C 0xdc06 solo la de esta pagina
+C 0xdc08 el registro de subranuras
+C 0xdc0b que se lee del reves
+C 0xdc0c deja como estaban las otras tres paginas
+C 0xdc12 y ahora la ranura
+C 0xdc15 las ranuras de las cuatro paginas
+C 0xdc17 las otras paginas, como estaban
+C 0xdc19 las ranuras de las cuatro paginas
+C 0xdc1b fin de cambia_de_ranura
+L 0xdbf4 ram_en_la_pagina_2_1
+L 0xdbfa ram_en_la_pagina_2_2
+L 0xdc00 ram_en_la_pagina_2_3

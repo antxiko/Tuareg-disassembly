@@ -1,0 +1,16 @@
+# Tuareg, pantalla: lo escrito a mano (work/notas.txt y work/gen.py)
+L 0x88B8 ensenia_la_pantalla Los puntos, y los colores del Spectrum pasados a los del MSX
+L 0x8961 apaga_la_pantalla El registro 1 del VDP
+L 0x896C enciende_la_pantalla El registro 1 del VDP
+C 0x8900 la tinta del fondo, hacia abajo
+C 0x8901 van dos
+C 0x8902 y tres
+C 0x891e la tinta, a los cuatro bits de arriba
+C 0x891f van dos
+C 0x8920 van tres
+C 0x8921 y cuatro
+D 0x8951 0x8961 colores_del_spectrum El color del MSX para cada uno
+D 0x897D 0x8992 resto_897D Lo que hubiera en la memoria al grabar la cinta
+D 0x8992 0xA192 puntos_de_la_pantalla Los tres tercios
+D 0xA192 0xA492 colores_de_la_pantalla 768, como los del Spectrum
+D 0xA492 0xA495 suelto_A492 Tres bytes que nadie usa
